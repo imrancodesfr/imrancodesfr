@@ -13,8 +13,11 @@ Tech Stack
 Featured Projects
 
 "Reel-Trace" (https://github.com/imrancodesfr/Reel-Trace)| Movie discovery through remembered scenes and dialogues
+
 "GeoSphere" (https://github.com/imrancodesfr/GeoSphere)| Geography quiz application with leaderboards and achievements
+
 "Ephemeral Secret Vault" (https://github.com/imrancodesfr/Ephemeral-Secret-Vault)| Blockchain-based secret storage and recovery
+
 "Pandemic Network Analyzer" (https://github.com/imrancodesfr/pandemic-network-analyzer)| Network analysis and machine-learning-based pandemic insights
 
 Connect
